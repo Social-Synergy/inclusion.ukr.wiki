@@ -1,19 +1,18 @@
-Welcome to the "Inclusion UKR" wiki!
+Hello and welcome to the “Inclusion UKR” wiki!
 
-Hello everyone!
+Thank you for your interest in the new Ukrainian Cyrillic font “Inclusion UKR” developed by UNICEF Ukraine in partnership with NGO “Social Synergy”.
 
-Thank you for your interest in the "Inclusion UKR" font.
+“Inclusion UKR” was specifically designed to be convenient for a wide range of users, including those with dyslexia. For reference, Dyslexia is a feature of the brain that causes difficulty in perception and interpretation of printed characters. Latin type fonts have long been developed and used to help mitigate such difficulties, but the need of those, who use Cyrillic script hasn’t been met. Unlike some recent attempts to adapt existing Latin analogues, “Inclusion UKR” is a fundamentally new type font created in Ukraine in close collaboration with scientists and tested for convenience with a substantially large group of children, who have dyslexia and experience difficulties with acquiring reading skills.
 
-You can download the "Inclusion UKR" font for non-commercial use under the [CC BY-NC-SA license](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode) by filling out this form.
+The font was designed by the Ukrainian artist, illustrator and type-designer Oleh Petrenko-Zanevsky, well known to young readers and their parents for illustrations in children's books from publishing houses [А-БА-БА-ГА-ЛА-МА-ГА](http://ababahalamaha.com.ua/en), [ВСЛ](https://starylev.com.ua/foreign-rights) and many others. Related research study was coordinated by Romana Ivanus.
 
-You can view the font installation instructions by [clicking here] (https://support.microsoft.com/en-us/help/314960/how-to-install-or-remove-a-font-in-windows).
+Further development of styles and symbols will continue as well as testing for usability by a wider range of readers. The font will also be made available for commercial use by publishers of children's, educational and other literature. Currently, the font is open for non-commercial use the [CC BY-NC-SA license](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
 
-A new Ukrainian Cyrillic font Inclusion.ukr has been developed with the support of UNICEF Ukraine and the participation of NGO "Social Synergy". The peculiarity of this font is its convenience for a wide range of users, including those with dyslexia. (Reference: Dyslexia — a feature of the brain that causes difficulty in the perception and interpretation of printed characters).
-It is more difficult for children with dyslexia to acquire reading skills. International fonts have long been developed and used to help overcome such difficulties. Unlike recent attempts to adapt pre-existing Latin fonts, Inclusion.ukr is a fundamentally new font created in Ukraine in close collaboration with scientists and tested for convenience by children with dyslexia.
-Testing for usability by a wider range of readers will continue. In the meantime, the font is free for non-commercial use and available for use by publishers of children's, educational and other literature.
+For free download please follow the link below. You will have to accept license agreement and fill out the form.
 
-The font was created by Ukrainian artist Oleg Petrenko-Zanevsky, especially known to young readers and their parents for illustrations in children's books (publishing house A-BA-BA-HA-LA-MA-GA and many others). Font development research was conducted by Romana Ivanus.
+[Download the "Inclusion UKR" font](https://forms.gle/WNAgZQPpsNcVP54w5)
 
-By using the font, I confirm that I agree to the Terms of use.
 
-Please [fill a form](https://forms.gle/WNAgZQPpsNcVP54w5) for font download.
+You can also view the font installation instructions by [clicking here](https://support.microsoft.com/en-us/help/314960/how-to-install-or-remove-a-font-in-windows).
+
+Happy typing!
