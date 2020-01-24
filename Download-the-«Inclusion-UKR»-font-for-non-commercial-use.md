@@ -16,4 +16,4 @@ The font was created by Ukrainian artist Oleg Petrenko-Zanevsky, especially know
 
 By using the font, I confirm that I agree to the Terms of use.
 
-Please [fill a form] (https://forms.gle/WNAgZQPpsNcVP54w5) for font download.
+Please [fill a form](https://forms.gle/WNAgZQPpsNcVP54w5) for font download.
