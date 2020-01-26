@@ -8,7 +8,8 @@ The font was designed by the Ukrainian artist, illustrator and type-designer Ole
 
 Further development of styles and symbols will continue as well as testing for usability by a wider range of readers. The font will also be made available for commercial use by publishers of children's, educational and other literature. Currently, the font is open for non-commercial use the [CC BY-NC-SA license](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
 
-For free download please follow the link below. You will have to accept license agreement and fill out the form.
+For free download please follow the link below. You will have to accept license agreement and enter your email address in the Google form.
+
 
 [Download the "Inclusion UKR" font](https://forms.gle/WNAgZQPpsNcVP54w5)
 
